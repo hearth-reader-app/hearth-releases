@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.6",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.4.6/hearth-release.apk",
-  "sha256": "448723c928563abe05ddd6e9e926c331722bef35a7d1e6548e8f011c70b4d910",
-  "changelog": "Fixed Amy voice crash (verified on Android); faster voice switching; Settings shows native crashes, ANRs, and low-memory kills"
+  "versionCode": 13,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.5.1/hearth-release.apk",
+  "sha256": "c795131e4201e011bc278376802c5c7d35a31e663be8d5fc992d5d762fbaabe2",
+  "changelog": "Kristin, Norman, and Arctic speak again, including after pause. Return to the same page; reading continues with the screen off."
 }
