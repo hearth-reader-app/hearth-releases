@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.5.1/hearth-release.apk",
-  "sha256": "c795131e4201e011bc278376802c5c7d35a31e663be8d5fc992d5d762fbaabe2",
-  "changelog": "Kristin, Norman, and Arctic speak again, including after pause. Return to the same page; reading continues with the screen off."
+  "versionCode": 14,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.6.0/hearth-release.apk",
+  "sha256": "36aca14fb29777af4a32046d8b18b5c87121e546c49412b454259688f4e962c5",
+  "changelog": "Scribble Hub and Wuxiaworld join Royal Road, with a sampler of first chapters and up to 50 chapters saved offline. Lock-screen and headphone buttons reach Hearth while a chapter plays."
 }
