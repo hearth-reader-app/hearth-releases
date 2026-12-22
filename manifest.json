@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.6.0/hearth-release.apk",
-  "sha256": "36aca14fb29777af4a32046d8b18b5c87121e546c49412b454259688f4e962c5",
-  "changelog": "Scribble Hub and Wuxiaworld join Royal Road, with a sampler of first chapters and up to 50 chapters saved offline. Lock-screen and headphone buttons reach Hearth while a chapter plays."
+  "versionCode": 15,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.6.1/hearth-release.apk",
+  "sha256": "c7a4262e6636c83ac9bf007c580ab9a1eb99ff306a82a752b59edace2ecf95b5",
+  "changelog": "Fenrir Realm is on Home. The address bar has a clear button. Scene-break lines stay on the page and are not read aloud. Closing the app returns to the same chapter, sentence, and scroll position. On every site, in-page chapter changes are picked up without a reload, and playback stops if the next page is still the same chapter."
 }
