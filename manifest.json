@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.6.1/hearth-release.apk",
-  "sha256": "c7a4262e6636c83ac9bf007c580ab9a1eb99ff306a82a752b59edace2ecf95b5",
-  "changelog": "Fenrir Realm is on Home. The address bar has a clear button. Scene-break lines stay on the page and are not read aloud. Closing the app returns to the same chapter, sentence, and scroll position. On every site, in-page chapter changes are picked up without a reload, and playback stops if the next page is still the same chapter."
+  "versionCode": 16,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.0/hearth-release.apk",
+  "sha256": "744a7c24a65d78033258c9cbefdcefba848268fc9ea613edf246ea22707d0d86",
+  "changelog": "Each story is now saved as a real EPUB on the phone. Hearth reads and listens from that file, so already-saved chapters open offline without reloading the page. Closing the app returns to the same chapter, sentence, and scroll position. You can import an EPUB into the library, or tap Export / Open EPUB to share the file or open it in another reader."
 }
