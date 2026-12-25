@@ -1,7 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.0/hearth-release.apk",
-  "sha256": "744a7c24a65d78033258c9cbefdcefba848268fc9ea613edf246ea22707d0d86",
-  "changelog": "Each story is now saved as a real EPUB on the phone. Hearth reads and listens from that file, so already-saved chapters open offline without reloading the page. Closing the app returns to the same chapter, sentence, and scroll position. You can import an EPUB into the library, or tap Export / Open EPUB to share the file or open it in another reader."
+  "versionCode": 17,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.1/hearth-release.apk",
+  "sha256": "ff971fa3b25ff4d74025cb0d32360a3fcd59e955d5354e0dcbd4c97ee6a2e6e6",
+  "changelog": "Safer EPUB writes, live speed and pitch, process-death restore, Fenrir next-chapter clicks, Drive upload errors, and audio that no longer turns down Hearth's own voice."
 }
+
+
+
+
+
+
+
