@@ -1,7 +1,7 @@
 {
-    "versionCode": 20,
-    "versionName": "1.7.4",
-    "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.4/hearth-release.apk",
-    "sha256": "3562c7e2ab22c3afeab9a8cc01e095e965803bdc1e6b4bf7df3946ce2c10cd06",
-    "changelog": "Adds one-tap missed-ad upload and auto-closes slipped-through sticky ad overlays, including ads that reopen."
+  "versionCode": 20,
+  "versionName": "1.7.4",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.4/hearth-release.apk",
+  "sha256": "3562c7e2ab22c3afeab9a8cc01e095e965803bdc1e6b4bf7df3946ce2c10cd06",
+  "changelog": "Adds one-tap missed-ad upload and auto-closes slipped-through sticky ad overlays, including ads that reopen."
 }
