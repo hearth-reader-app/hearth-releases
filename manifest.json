@@ -1,14 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.3/hearth-release.apk",
-  "sha256": "99aebb1b85f83a25becb1ccd0839413d0e21ecb81cde6a1f81875f91254141dd",
-  "changelog": "Blocks Fenrir Realm first-party ads, dismisses custom essential-only cookie banners, and adds Report missed ad."
+    "versionCode": 20,
+    "versionName": "1.7.4",
+    "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.4/hearth-release.apk",
+    "sha256": "3562c7e2ab22c3afeab9a8cc01e095e965803bdc1e6b4bf7df3946ce2c10cd06",
+    "changelog": "Adds one-tap missed-ad upload and auto-closes slipped-through sticky ad overlays, including ads that reopen."
 }
-
-
-
-
-
-
-
