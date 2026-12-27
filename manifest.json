@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.2/hearth-release.apk",
-  "sha256": "51714d6e447cd9dcbea16884fd8395caa7c8b8b4f82fc66ad43851a6653df2c0",
-  "changelog": "Full ad and tracking blocker: network filters, cosmetic hiding, popup blocking, and tracking-parameter cleanup."
+  "versionCode": 19,
+  "versionName": "1.7.3",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.3/hearth-release.apk",
+  "sha256": "99aebb1b85f83a25becb1ccd0839413d0e21ecb81cde6a1f81875f91254141dd",
+  "changelog": "Blocks Fenrir Realm first-party ads, dismisses custom essential-only cookie banners, and adds Report missed ad."
 }
 
 
