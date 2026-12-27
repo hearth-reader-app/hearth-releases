@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.1/hearth-release.apk",
-  "sha256": "ff971fa3b25ff4d74025cb0d32360a3fcd59e955d5354e0dcbd4c97ee6a2e6e6",
-  "changelog": "Safer EPUB writes, live speed and pitch, process-death restore, Fenrir next-chapter clicks, Drive upload errors, and audio that no longer turns down Hearth's own voice."
+  "versionCode": 18,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.2/hearth-release.apk",
+  "sha256": "51714d6e447cd9dcbea16884fd8395caa7c8b8b4f82fc66ad43851a6653df2c0",
+  "changelog": "Full ad and tracking blocker: network filters, cosmetic hiding, popup blocking, and tracking-parameter cleanup."
 }
 
 
