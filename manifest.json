@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.4/hearth-release.apk",
-  "sha256": "3562c7e2ab22c3afeab9a8cc01e095e965803bdc1e6b4bf7df3946ce2c10cd06",
-  "changelog": "Adds one-tap missed-ad upload and auto-closes slipped-through sticky ad overlays, including ads that reopen."
+  "versionCode": 21,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.5/hearth-release.apk",
+  "sha256": "c44e20d50fb2ecce46558ff0d8bf1a6b67ccea102ee820a265e78b23d3593b2f",
+  "changelog": "Adds a Patreon adapter for serialized novels in collections, including newest-first next-chapter order."
 }
