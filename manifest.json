@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.7.6",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.6/hearth-release.apk",
-  "sha256": "0c710fac0eca7f5df4b4f6e2807ceb7881be217bb4833c8ca655640ee4b05580",
-  "changelog": "Fixes overlay, consent, and filter allowlist bugs from the 1.7.5 audit, and adds remaining listening time plus paywall-aware chapter counts."
+  "versionCode": 23,
+  "versionName": "1.7.7",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.7/hearth-release.apk",
+  "sha256": "cf5a0e6a861f567ff41daf512ca977e0a71a7e8c298a4c84cac998334a91876c",
+  "changelog": "Adds engagement-aware new-chapter alerts, browser taste logging, and personalized For You recommendations."
 }
 
 
