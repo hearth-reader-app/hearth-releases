@@ -1,10 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.8",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.8/hearth-release.apk",
-  "sha256": "db4884a40613f66fc6119265c30450730462ce45d09d26b9c511cfbfb9f2c886",
-  "changelog": "Adds a verified Sky Demon Order adapter, Korean translation site rules, wait-for-free unlock labels, spoken paywall stop, and Korean-novel TTS cleaners."
+  "versionCode": 25,
+  "versionName": "1.7.9",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.9/hearth-release.apk",
+  "sha256": "9630755f2d7b8e40a8279927c32f879ecc6476034021fc6fb8030947ecd84785",
+  "changelog": "Adds one-tap Download whole book to EPUB, with resume, paywall skips, progress, Export / Share, and offline listening from the local EPUB."
 }
+
+
 
 
 
