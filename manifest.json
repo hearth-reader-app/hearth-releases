@@ -1,7 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.5",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.5/hearth-release.apk",
-  "sha256": "c44e20d50fb2ecce46558ff0d8bf1a6b67ccea102ee820a265e78b23d3593b2f",
-  "changelog": "Adds a Patreon adapter for serialized novels in collections, including newest-first next-chapter order."
+  "versionCode": 22,
+  "versionName": "1.7.6",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.6/hearth-release.apk",
+  "sha256": "0c710fac0eca7f5df4b4f6e2807ceb7881be217bb4833c8ca655640ee4b05580",
+  "changelog": "Fixes overlay, consent, and filter allowlist bugs from the 1.7.5 audit, and adds remaining listening time plus paywall-aware chapter counts."
 }
+
+
+
+
+
+
+
