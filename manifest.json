@@ -1,12 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "1.7.7",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.7/hearth-release.apk",
-  "sha256": "cf5a0e6a861f567ff41daf512ca977e0a71a7e8c298a4c84cac998334a91876c",
-  "changelog": "Adds engagement-aware new-chapter alerts, browser taste logging, and personalized For You recommendations."
+  "versionCode": 24,
+  "versionName": "1.7.8",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.8/hearth-release.apk",
+  "sha256": "db4884a40613f66fc6119265c30450730462ce45d09d26b9c511cfbfb9f2c886",
+  "changelog": "Adds a verified Sky Demon Order adapter, Korean translation site rules, wait-for-free unlock labels, spoken paywall stop, and Korean-novel TTS cleaners."
 }
-
-
 
 
 
