@@ -1,7 +1,14 @@
 {
-  "versionCode": 26,
-  "versionName": "1.7.10",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.10/hearth-release.apk",
-  "sha256": "d03681f4c780fd9cfacdf6d8fdda57e60253daebcdbb2f7701fa8ae7c576c71d",
-  "changelog": "Fixes Cloudflare Turnstile loops on Sky Demon Order and other protected sites, and keeps challenge pages out of saved chapters."
+  "versionCode": 27,
+  "versionName": "1.7.11",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.11/hearth-release.apk",
+  "sha256": "21840efd92b938f8ff092940b2cef4a5e37a058dddade1bf72a5b333f54bb441",
+  "changelog": "Makes bulk EPUB download show immediately, stay visible on every screen, and keep running while you read, browse, or listen."
 }
+
+
+
+
+
+
+
