@@ -1,12 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.11",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.7.11/hearth-release.apk",
-  "sha256": "21840efd92b938f8ff092940b2cef4a5e37a058dddade1bf72a5b333f54bb441",
-  "changelog": "Makes bulk EPUB download show immediately, stay visible on every screen, and keep running while you read, browse, or listen."
+  "versionCode": 28,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.0/hearth-release.apk",
+  "sha256": "bf38f352e37b3946ec5dbfd4715f39ac84218bb2df757bf77854f75c7235a2fe",
+  "changelog": "Adds a Library tab with filters, search, sort, and two-column Fold layout; read-along highlight with Follow voice, tap-to-jump, mini-player, and Aa themes; plus headphone-unplug pause, Settings grouping, EPUB export/import polish, and Undo for remove/drop."
 }
-
-
 
 
 
