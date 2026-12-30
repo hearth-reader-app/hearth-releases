@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.3/hearth-release.apk",
-  "sha256": "250eb8fefb204034c8e354170cfece25d426c62cdec490afad188e71f9a00199",
-  "changelog": "Listen now reads the live webpage instead of the previous book, and Hearth no longer auto-opens a dropped book or a reader the user already left."
+  "versionCode": 32,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.4/hearth-release.apk",
+  "sha256": "65e6b2252ab2b2e2be95413ea95d328f91a230c91c2857fa863a7cdcab37045a",
+  "changelog": "Fixes Fenrir Realm false chapter locks from Tailwind block classes and sign-in chrome, reads the full reader-area chapter instead of the synopsis, strips zero-width watermarks, and follows icon-only Next buttons."
 }
