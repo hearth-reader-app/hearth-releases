@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.2/hearth-release.apk",
-  "sha256": "e4fb2e1243e9735204fe5dd701be652a05c3f4f8b6d869384e8fc56857d09ddc",
-  "changelog": "Fixes Fenrir Realm Next staying on Chapter 6 by skipping stale caches, waiting for hydrated reader text, falling back to Chapter 7 when TOC and nextUrl are empty, and retrying with a fresh load or Fenrir Next click."
+  "versionCode": 31,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.3/hearth-release.apk",
+  "sha256": "250eb8fefb204034c8e354170cfece25d426c62cdec490afad188e71f9a00199",
+  "changelog": "Listen now reads the live webpage instead of the previous book, and Hearth no longer auto-opens a dropped book or a reader the user already left."
 }
