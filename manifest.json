@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.0/hearth-release.apk",
-  "sha256": "bf38f352e37b3946ec5dbfd4715f39ac84218bb2df757bf77854f75c7235a2fe",
-  "changelog": "Adds a Library tab with filters, search, sort, and two-column Fold layout; read-along highlight with Follow voice, tap-to-jump, mini-player, and Aa themes; plus headphone-unplug pause, Settings grouping, EPUB export/import polish, and Undo for remove/drop."
+  "versionCode": 29,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.1/hearth-release.apk",
+  "sha256": "c4a92110689979d98f26f7167fb748994400400f7be3d6a85ee5972a7a2e39fb",
+  "changelog": "Fixes empty Chapters lists on imported EPUBs, bulk download counts, TTS/service ANRs, browser Listen/Try again recovery, Cover front matter, Settings voice picker and crash summary, and overlapping chrome."
 }
