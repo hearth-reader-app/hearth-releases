@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.1/hearth-release.apk",
-  "sha256": "c4a92110689979d98f26f7167fb748994400400f7be3d6a85ee5972a7a2e39fb",
-  "changelog": "Fixes empty Chapters lists on imported EPUBs, bulk download counts, TTS/service ANRs, browser Listen/Try again recovery, Cover front matter, Settings voice picker and crash summary, and overlapping chrome."
+  "versionCode": 30,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.2/hearth-release.apk",
+  "sha256": "e4fb2e1243e9735204fe5dd701be652a05c3f4f8b6d869384e8fc56857d09ddc",
+  "changelog": "Fixes Fenrir Realm Next staying on Chapter 6 by skipping stale caches, waiting for hydrated reader text, falling back to Chapter 7 when TOC and nextUrl are empty, and retrying with a fresh load or Fenrir Next click."
 }
