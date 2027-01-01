@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.8.4",
-  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.4/hearth-release.apk",
-  "sha256": "65e6b2252ab2b2e2be95413ea95d328f91a230c91c2857fa863a7cdcab37045a",
-  "changelog": "Fixes Fenrir Realm false chapter locks from Tailwind block classes and sign-in chrome, reads the full reader-area chapter instead of the synopsis, strips zero-width watermarks, and follows icon-only Next buttons."
+  "versionCode": 33,
+  "versionName": "1.8.5",
+  "apkUrl": "https://github.com/hearth-reader-app/hearth-releases/releases/download/v1.8.5/hearth-release.apk",
+  "sha256": "45f2ba559469b720b271988fd646043510d90d3bd9853605d90d5e314d2b272e",
+  "changelog": "Adds a distraction-free Clean Reading View with extra bottom scrolling and a live-preview Aa sheet for text size and layout. Fixes false chapter locks, fills missing tables of contents on Royal Road, Wuxiaworld, and other sites, removes translator notes and site clutter, and improves WebNovel extraction and next-chapter navigation."
 }
